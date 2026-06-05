@@ -2,6 +2,10 @@ target/
 *.class
 controle_financeiro.db
 *.db-journal
-.vscode/
+.mvn/wrapper/apache-maven-*/
+.mvn/wrapper/*.zip
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
 .idea/
 *.log

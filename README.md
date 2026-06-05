@@ -34,12 +34,12 @@ O objetivo do sistema é demonstrar, de forma funcional e apresentável, uma sol
 
 1. Abra a pasta `SistemaFinanceiroMVP` no VS Code.
 2. Instale a extensão **Extension Pack for Java**.
-3. Instale o Maven, se ele ainda não estiver disponível no terminal.
+3. Se não tiver Maven instalado, use o arquivo `mvnw.cmd` incluído no projeto.
 4. Abra o terminal integrado do VS Code.
 5. Execute:
 
 ```powershell
-mvn clean javafx:run
+.\mvnw.cmd clean javafx:run
 ```
 
 6. Faça login com:
@@ -60,10 +60,16 @@ cd SistemaFinanceiroMVP
 Execute:
 
 ```powershell
-mvn clean javafx:run
+.\mvnw.cmd clean javafx:run
 ```
 
 Na primeira execução, o arquivo `controle_financeiro.db` será criado automaticamente na raiz do projeto.
+
+Se o Maven já estiver instalado e configurado no PATH, também é possível executar:
+
+```powershell
+mvn clean javafx:run
+```
 
 ## Estrutura de Pastas
 
@@ -73,6 +79,9 @@ SistemaFinanceiroMVP/
 ├── README.md
 ├── RELATO_CONSTRUCAO.md
 ├── CHECKLIST_AVALIACAO.md
+├── mvnw.cmd
+├── .mvn/
+├── .vscode/
 ├── src/
 │   └── main/
 │       ├── java/
@@ -112,6 +121,16 @@ SistemaFinanceiroMVP/
 - Confirmação de exclusão.
 - Arquivo `controle_financeiro.db` na raiz do projeto.
 - Estrutura MVC no VS Code.
+
+## Problemas Comuns
+
+Se aparecer a mensagem `mvn não é reconhecido`, execute o comando com o wrapper:
+
+```powershell
+.\mvnw.cmd clean javafx:run
+```
+
+Se a primeira execução demorar, é normal: o Maven e as dependências JavaFX/SQLite podem ser baixados automaticamente.
 
 ## Possíveis Melhorias Futuras
 

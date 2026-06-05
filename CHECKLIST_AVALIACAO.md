@@ -56,6 +56,12 @@
 ## Comando de Execução
 
 ```powershell
+.\mvnw.cmd clean javafx:run
+```
+
+Alternativa para máquinas com Maven instalado:
+
+```powershell
 mvn clean javafx:run
 ```
 
