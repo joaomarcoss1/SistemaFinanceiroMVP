@@ -1,0 +1,7 @@
+target/
+*.class
+controle_financeiro.db
+*.db-journal
+.vscode/
+.idea/
+*.log
